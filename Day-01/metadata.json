@@ -1,0 +1,12 @@
+{
+  "day": 1,
+  "date": "2025-02-01",
+  "topic": "Network Topologies, LAN/MAN/WAN & Packet vs. Circuit Switching",
+  "commit_messages": [
+    "Day 01: add topologies and switching theory notes to README",
+    "Day 01: document key formulas and worked example for topologies and switching",
+    "Day 01: implement network_lab.py demo for topologies and switching",
+    "Day 01: add practice questions and code walkthrough",
+    "Day 01: update metadata.json and finalize topologies and switching notes"
+  ]
+}
