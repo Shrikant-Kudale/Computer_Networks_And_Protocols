@@ -120,3 +120,4 @@ if __name__ == "__main__":
 - Revision 2: Cross-checked formulas against the lecture slides.
 - Revision 3: Improved readability of the protocol description.
 - Revision 4: Polished the summary and revision checklist.
+- Revision 5: Cross-checked formulas against the lecture slides.
