@@ -1,0 +1,12 @@
+{
+  "day": 2,
+  "date": "2025-02-02",
+  "topic": "The 7-Layer OSI Reference Model vs. 4-Layer TCP/IP Stack",
+  "commit_messages": [
+    "Day 02: add OSI and TCP/IP models theory notes to README",
+    "Day 02: document key formulas and worked example for OSI and TCP/IP models",
+    "Day 02: implement network_lab.py demo for OSI and TCP/IP models",
+    "Day 02: add practice questions and code walkthrough",
+    "Day 02: update metadata.json and finalize OSI and TCP/IP models notes"
+  ]
+}
