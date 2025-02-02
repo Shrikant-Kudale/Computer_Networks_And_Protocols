@@ -118,3 +118,4 @@ if __name__ == "__main__":
 
 - Revision 1: Reviewed code comments for clarity.
 - Revision 2: Cross-checked formulas against the lecture slides.
+- Revision 3: Improved readability of the protocol description.
