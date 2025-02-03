@@ -1,0 +1,12 @@
+{
+  "day": 3,
+  "date": "2025-02-03",
+  "topic": "Physical Layer — Transmission Media, Bandwidth, Latency & Shannon Capacity",
+  "commit_messages": [
+    "Day 03: add physical layer and Shannon capacity theory notes to README",
+    "Day 03: document key formulas and worked example for physical layer and Shannon capacity",
+    "Day 03: implement network_lab.py demo for physical layer and Shannon capacity",
+    "Day 03: add practice questions and code walkthrough",
+    "Day 03: update metadata.json and finalize physical layer and Shannon capacity notes"
+  ]
+}
