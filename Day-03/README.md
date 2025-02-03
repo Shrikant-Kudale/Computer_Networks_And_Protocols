@@ -115,3 +115,7 @@ if __name__ == "__main__":
 ---
 
 [← Day-02](../Day-02/README.md) | [Repository home](../README.md) | [Day-04 →](../Day-04/README.md)
+
+## Revision Notes
+
+- Revision 1: Improved readability of the protocol description.
