@@ -1,0 +1,12 @@
+{
+  "day": 4,
+  "date": "2025-02-04",
+  "topic": "Data Link Layer — Framing, Byte/Bit Stuffing & MAC Addressing",
+  "commit_messages": [
+    "Day 04: add framing, stuffing and MAC addresses theory notes to README",
+    "Day 04: document key formulas and worked example for framing, stuffing and MAC addresses",
+    "Day 04: implement network_lab.py demo for framing, stuffing and MAC addresses",
+    "Day 04: add practice questions and code walkthrough",
+    "Day 04: update metadata.json and finalize framing, stuffing and MAC addresses notes"
+  ]
+}
