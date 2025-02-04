@@ -138,3 +138,4 @@ if __name__ == "__main__":
 - Revision 3: Fixed minor typos and improved heading consistency.
 - Revision 4: Re-read the theory section and tightened the wording.
 - Revision 5: Reviewed code comments for clarity.
+- Revision 6: Polished the summary and revision checklist.
