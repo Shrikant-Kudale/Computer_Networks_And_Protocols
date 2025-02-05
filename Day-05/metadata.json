@@ -1,0 +1,12 @@
+{
+  "day": 5,
+  "date": "2025-02-05",
+  "topic": "Error Detection & Correction — Parity, Checksum & CRC (`zlib.crc32`)",
+  "commit_messages": [
+    "Day 05: add error detection and correction theory notes to README",
+    "Day 05: document key formulas and worked example for error detection and correction",
+    "Day 05: implement network_lab.py demo for error detection and correction",
+    "Day 05: add practice questions and code walkthrough",
+    "Day 05: update metadata.json and finalize error detection and correction notes"
+  ]
+}
