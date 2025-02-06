@@ -1,0 +1,12 @@
+{
+  "day": 6,
+  "date": "2025-02-06",
+  "topic": "Flow & Error Control — Stop-and-Wait, Go-Back-N & Selective Repeat",
+  "commit_messages": [
+    "Day 06: add flow and error control protocols theory notes to README",
+    "Day 06: document key formulas and worked example for flow and error control protocols",
+    "Day 06: implement network_lab.py demo for flow and error control protocols",
+    "Day 06: add practice questions and code walkthrough",
+    "Day 06: update metadata.json and finalize flow and error control protocols notes"
+  ]
+}
