@@ -113,3 +113,4 @@ if __name__ == "__main__":
 - Revision 2: Polished the summary and revision checklist.
 - Revision 3: Added a clarifying remark to the worked example.
 - Revision 4: Re-verified the practice questions and their intent.
+- Revision 5: Added a clarifying remark to the worked example.
