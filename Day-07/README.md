@@ -113,3 +113,4 @@ if __name__ == "__main__":
 - Revision 1: Added a clarifying remark to the worked example.
 - Revision 2: Polished the summary and revision checklist.
 - Revision 3: Fixed minor typos and improved heading consistency.
+- Revision 4: Polished the summary and revision checklist.
