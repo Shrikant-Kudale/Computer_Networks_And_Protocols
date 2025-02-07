@@ -1,0 +1,12 @@
+{
+  "day": 7,
+  "date": "2025-02-07",
+  "topic": "Medium Access Control — ALOHA, CSMA/CD (Ethernet) & CSMA/CA (Wi-Fi)",
+  "commit_messages": [
+    "Day 07: add medium access control theory notes to README",
+    "Day 07: document key formulas and worked example for medium access control",
+    "Day 07: implement network_lab.py demo for medium access control",
+    "Day 07: add practice questions and code walkthrough",
+    "Day 07: update metadata.json and finalize medium access control notes"
+  ]
+}
