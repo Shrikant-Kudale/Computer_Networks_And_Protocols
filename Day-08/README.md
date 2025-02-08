@@ -127,3 +127,4 @@ if __name__ == "__main__":
 ## Revision Notes
 
 - Revision 1: Added a clarifying remark to the worked example.
+- Revision 2: Reviewed code comments for clarity.
