@@ -131,3 +131,4 @@ if __name__ == "__main__":
 - Revision 3: Re-read the theory section and tightened the wording.
 - Revision 4: Re-read the theory section and tightened the wording.
 - Revision 5: Polished the summary and revision checklist.
+- Revision 6: Fixed minor typos and improved heading consistency.
