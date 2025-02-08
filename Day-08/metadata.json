@@ -1,0 +1,12 @@
+{
+  "day": 8,
+  "date": "2025-02-08",
+  "topic": "Network Layer — IPv4 Header Structure & Packet Fragmentation (`struct`)",
+  "commit_messages": [
+    "Day 08: add IPv4 header and fragmentation theory notes to README",
+    "Day 08: document key formulas and worked example for IPv4 header and fragmentation",
+    "Day 08: implement network_lab.py demo for IPv4 header and fragmentation",
+    "Day 08: add practice questions and code walkthrough",
+    "Day 08: update metadata.json and finalize IPv4 header and fragmentation notes"
+  ]
+}
