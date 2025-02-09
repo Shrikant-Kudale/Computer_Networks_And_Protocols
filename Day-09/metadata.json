@@ -1,0 +1,12 @@
+{
+  "day": 9,
+  "date": "2025-02-09",
+  "topic": "IPv4 Addressing, Classful vs. Classless (CIDR) & Subnetting (`ipaddress`)",
+  "commit_messages": [
+    "Day 09: add IPv4 addressing and subnetting theory notes to README",
+    "Day 09: document key formulas and worked example for IPv4 addressing and subnetting",
+    "Day 09: implement network_lab.py demo for IPv4 addressing and subnetting",
+    "Day 09: add practice questions and code walkthrough",
+    "Day 09: update metadata.json and finalize IPv4 addressing and subnetting notes"
+  ]
+}
