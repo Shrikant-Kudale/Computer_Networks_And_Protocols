@@ -116,3 +116,4 @@ if __name__ == "__main__":
 - Revision 2: Reviewed code comments for clarity.
 - Revision 3: Fixed minor typos and improved heading consistency.
 - Revision 4: Polished the summary and revision checklist.
+- Revision 5: Re-verified the practice questions and their intent.
