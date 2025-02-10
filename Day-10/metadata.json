@@ -1,0 +1,12 @@
+{
+  "day": 10,
+  "date": "2025-02-10",
+  "topic": "Variable Length Subnet Masking (VLSM) & Supernetting Worked Examples",
+  "commit_messages": [
+    "Day 10: add VLSM and supernetting theory notes to README",
+    "Day 10: document key formulas and worked example for VLSM and supernetting",
+    "Day 10: implement network_lab.py demo for VLSM and supernetting",
+    "Day 10: add practice questions and code walkthrough",
+    "Day 10: update metadata.json and finalize VLSM and supernetting notes"
+  ]
+}
