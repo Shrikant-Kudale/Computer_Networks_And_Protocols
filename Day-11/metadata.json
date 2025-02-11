@@ -1,0 +1,12 @@
+{
+  "day": 11,
+  "date": "2025-02-11",
+  "topic": "Address Resolution Protocol (ARP), ICMP Ping & Traceroute Mechanics",
+  "commit_messages": [
+    "Day 11: add ARP, ICMP and traceroute theory notes to README",
+    "Day 11: document key formulas and worked example for ARP, ICMP and traceroute",
+    "Day 11: implement network_lab.py demo for ARP, ICMP and traceroute",
+    "Day 11: add practice questions and code walkthrough",
+    "Day 11: update metadata.json and finalize ARP, ICMP and traceroute notes"
+  ]
+}
