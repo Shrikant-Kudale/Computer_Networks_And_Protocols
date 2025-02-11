@@ -125,3 +125,4 @@ if __name__ == "__main__":
 
 - Revision 1: Re-verified the practice questions and their intent.
 - Revision 2: Re-read the theory section and tightened the wording.
+- Revision 3: Fixed minor typos and improved heading consistency.
