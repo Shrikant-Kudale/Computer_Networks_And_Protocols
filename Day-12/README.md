@@ -122,3 +122,4 @@ if __name__ == "__main__":
 - Revision 2: Added a clarifying remark to the worked example.
 - Revision 3: Polished the summary and revision checklist.
 - Revision 4: Reviewed code comments for clarity.
+- Revision 5: Re-read the theory section and tightened the wording.
