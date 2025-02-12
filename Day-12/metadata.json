@@ -1,0 +1,12 @@
+{
+  "day": 12,
+  "date": "2025-02-12",
+  "topic": "IPv6 Addressing, Header Simplification & Dual-Stack Transition",
+  "commit_messages": [
+    "Day 12: add IPv6 addressing and transition theory notes to README",
+    "Day 12: document key formulas and worked example for IPv6 addressing and transition",
+    "Day 12: implement network_lab.py demo for IPv6 addressing and transition",
+    "Day 12: add practice questions and code walkthrough",
+    "Day 12: update metadata.json and finalize IPv6 addressing and transition notes"
+  ]
+}
