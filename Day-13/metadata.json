@@ -1,0 +1,12 @@
+{
+  "day": 13,
+  "date": "2025-02-13",
+  "topic": "Routing Fundamentals — Static vs. Dynamic & Distance Vector (Bellman-Ford)",
+  "commit_messages": [
+    "Day 13: add static and distance-vector routing theory notes to README",
+    "Day 13: document key formulas and worked example for static and distance-vector routing",
+    "Day 13: implement network_lab.py demo for static and distance-vector routing",
+    "Day 13: add practice questions and code walkthrough",
+    "Day 13: update metadata.json and finalize static and distance-vector routing notes"
+  ]
+}
