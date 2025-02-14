@@ -125,3 +125,4 @@ if __name__ == "__main__":
 
 - Revision 1: Polished the summary and revision checklist.
 - Revision 2: Cross-checked formulas against the lecture slides.
+- Revision 3: Cross-checked formulas against the lecture slides.
