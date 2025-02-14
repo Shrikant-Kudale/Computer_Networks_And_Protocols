@@ -1,0 +1,12 @@
+{
+  "day": 14,
+  "date": "2025-02-14",
+  "topic": "Link-State Routing (Dijkstra / OSPF) & Path-Vector (BGP Overview)",
+  "commit_messages": [
+    "Day 14: add link-state routing and BGP theory notes to README",
+    "Day 14: document key formulas and worked example for link-state routing and BGP",
+    "Day 14: implement network_lab.py demo for link-state routing and BGP",
+    "Day 14: add practice questions and code walkthrough",
+    "Day 14: update metadata.json and finalize link-state routing and BGP notes"
+  ]
+}
