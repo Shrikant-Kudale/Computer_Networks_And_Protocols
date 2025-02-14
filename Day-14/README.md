@@ -129,3 +129,4 @@ if __name__ == "__main__":
 - Revision 4: Polished the summary and revision checklist.
 - Revision 5: Reviewed code comments for clarity.
 - Revision 6: Fixed minor typos and improved heading consistency.
+- Revision 7: Added a clarifying remark to the worked example.
