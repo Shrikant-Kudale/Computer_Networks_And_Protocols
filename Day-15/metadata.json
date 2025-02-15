@@ -1,0 +1,12 @@
+{
+  "day": 15,
+  "date": "2025-02-15",
+  "topic": "Transport Layer — Ports, Multiplexing & UDP Datagram Sockets (`socket`)",
+  "commit_messages": [
+    "Day 15: add ports and UDP sockets theory notes to README",
+    "Day 15: document key formulas and worked example for ports and UDP sockets",
+    "Day 15: implement network_lab.py demo for ports and UDP sockets",
+    "Day 15: add practice questions and code walkthrough",
+    "Day 15: update metadata.json and finalize ports and UDP sockets notes"
+  ]
+}
