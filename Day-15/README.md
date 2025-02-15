@@ -117,3 +117,4 @@ if __name__ == "__main__":
 
 - Revision 1: Added a clarifying remark to the worked example.
 - Revision 2: Cross-checked formulas against the lecture slides.
+- Revision 3: Polished the summary and revision checklist.
