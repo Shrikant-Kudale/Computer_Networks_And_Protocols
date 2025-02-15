@@ -119,3 +119,4 @@ if __name__ == "__main__":
 - Revision 2: Cross-checked formulas against the lecture slides.
 - Revision 3: Polished the summary and revision checklist.
 - Revision 4: Reviewed code comments for clarity.
+- Revision 5: Re-read the theory section and tightened the wording.
