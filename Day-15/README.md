@@ -112,3 +112,7 @@ if __name__ == "__main__":
 ---
 
 [← Day-14](../Day-14/README.md) | [Repository home](../README.md) | [Day-16 →](../Day-16/README.md)
+
+## Revision Notes
+
+- Revision 1: Added a clarifying remark to the worked example.
