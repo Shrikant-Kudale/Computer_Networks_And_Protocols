@@ -1,0 +1,12 @@
+{
+  "day": 16,
+  "date": "2025-02-16",
+  "topic": "TCP Segment Structure, 3-Way Handshake & Connection Teardown",
+  "commit_messages": [
+    "Day 16: add TCP segments and handshake theory notes to README",
+    "Day 16: document key formulas and worked example for TCP segments and handshake",
+    "Day 16: implement network_lab.py demo for TCP segments and handshake",
+    "Day 16: add practice questions and code walkthrough",
+    "Day 16: update metadata.json and finalize TCP segments and handshake notes"
+  ]
+}
