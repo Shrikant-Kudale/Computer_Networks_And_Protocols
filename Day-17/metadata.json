@@ -1,0 +1,12 @@
+{
+  "day": 17,
+  "date": "2025-02-17",
+  "topic": "TCP Flow Control (Sliding Window) & Congestion Control (Slow Start, AIMD)",
+  "commit_messages": [
+    "Day 17: add TCP flow and congestion control theory notes to README",
+    "Day 17: document key formulas and worked example for TCP flow and congestion control",
+    "Day 17: implement network_lab.py demo for TCP flow and congestion control",
+    "Day 17: add practice questions and code walkthrough",
+    "Day 17: update metadata.json and finalize TCP flow and congestion control notes"
+  ]
+}
