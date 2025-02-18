@@ -139,3 +139,4 @@ if __name__ == "__main__":
 - Revision 1: Re-verified the practice questions and their intent.
 - Revision 2: Added a clarifying remark to the worked example.
 - Revision 3: Polished the summary and revision checklist.
+- Revision 4: Improved readability of the protocol description.
