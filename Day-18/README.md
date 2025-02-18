@@ -141,3 +141,4 @@ if __name__ == "__main__":
 - Revision 3: Polished the summary and revision checklist.
 - Revision 4: Improved readability of the protocol description.
 - Revision 5: Polished the summary and revision checklist.
+- Revision 6: Cross-checked formulas against the lecture slides.
