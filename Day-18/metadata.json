@@ -1,0 +1,12 @@
+{
+  "day": 18,
+  "date": "2025-02-18",
+  "topic": "Building a Multi-Client TCP Echo & Chat Server in Python (`socket` + `threading`)",
+  "commit_messages": [
+    "Day 18: add multi-client TCP echo and chat server theory notes to README",
+    "Day 18: document key formulas and worked example for multi-client TCP echo and chat server",
+    "Day 18: implement network_lab.py demo for multi-client TCP echo and chat server",
+    "Day 18: add practice questions and code walkthrough",
+    "Day 18: update metadata.json and finalize multi-client TCP echo and chat server notes"
+  ]
+}
