@@ -1,0 +1,12 @@
+{
+  "day": 19,
+  "date": "2025-02-19",
+  "topic": "Network Address Translation (NAT), PAT & Port Forwarding",
+  "commit_messages": [
+    "Day 19: add NAT, PAT and port forwarding theory notes to README",
+    "Day 19: document key formulas and worked example for NAT, PAT and port forwarding",
+    "Day 19: implement network_lab.py demo for NAT, PAT and port forwarding",
+    "Day 19: add practice questions and code walkthrough",
+    "Day 19: update metadata.json and finalize NAT, PAT and port forwarding notes"
+  ]
+}
