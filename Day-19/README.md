@@ -121,3 +121,4 @@ if __name__ == "__main__":
 ## Revision Notes
 
 - Revision 1: Reviewed code comments for clarity.
+- Revision 2: Re-verified the practice questions and their intent.
