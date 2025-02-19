@@ -125,3 +125,4 @@ if __name__ == "__main__":
 - Revision 3: Polished the summary and revision checklist.
 - Revision 4: Re-read the theory section and tightened the wording.
 - Revision 5: Polished the summary and revision checklist.
+- Revision 6: Re-verified the practice questions and their intent.
