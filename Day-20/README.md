@@ -118,3 +118,4 @@ if __name__ == "__main__":
 ## Revision Notes
 
 - Revision 1: Re-read the theory section and tightened the wording.
+- Revision 2: Fixed minor typos and improved heading consistency.
