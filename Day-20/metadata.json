@@ -1,0 +1,12 @@
+{
+  "day": 20,
+  "date": "2025-02-20",
+  "topic": "DHCP DORA Process & Dynamic IP Lease Management",
+  "commit_messages": [
+    "Day 20: add DHCP DORA and leases theory notes to README",
+    "Day 20: document key formulas and worked example for DHCP DORA and leases",
+    "Day 20: implement network_lab.py demo for DHCP DORA and leases",
+    "Day 20: add practice questions and code walkthrough",
+    "Day 20: update metadata.json and finalize DHCP DORA and leases notes"
+  ]
+}
