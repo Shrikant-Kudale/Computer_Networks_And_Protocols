@@ -129,3 +129,4 @@ if __name__ == "__main__":
 - Revision 3: Added a clarifying remark to the worked example.
 - Revision 4: Fixed minor typos and improved heading consistency.
 - Revision 5: Cross-checked formulas against the lecture slides.
+- Revision 6: Improved readability of the protocol description.
