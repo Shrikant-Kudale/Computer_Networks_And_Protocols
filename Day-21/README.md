@@ -126,3 +126,4 @@ if __name__ == "__main__":
 
 - Revision 1: Fixed minor typos and improved heading consistency.
 - Revision 2: Reviewed code comments for clarity.
+- Revision 3: Added a clarifying remark to the worked example.
