@@ -125,3 +125,4 @@ if __name__ == "__main__":
 ## Revision Notes
 
 - Revision 1: Fixed minor typos and improved heading consistency.
+- Revision 2: Reviewed code comments for clarity.
