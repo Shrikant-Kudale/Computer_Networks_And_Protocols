@@ -1,0 +1,12 @@
+{
+  "day": 21,
+  "date": "2025-02-21",
+  "topic": "Domain Name System (DNS) Hierarchy, Record Types & Resolution (`socket.gethostbyname_ex`)",
+  "commit_messages": [
+    "Day 21: add DNS hierarchy and resolution theory notes to README",
+    "Day 21: document key formulas and worked example for DNS hierarchy and resolution",
+    "Day 21: implement network_lab.py demo for DNS hierarchy and resolution",
+    "Day 21: add practice questions and code walkthrough",
+    "Day 21: update metadata.json and finalize DNS hierarchy and resolution notes"
+  ]
+}
