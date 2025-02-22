@@ -138,3 +138,4 @@ if __name__ == "__main__":
 
 - Revision 1: Fixed minor typos and improved heading consistency.
 - Revision 2: Cross-checked formulas against the lecture slides.
+- Revision 3: Improved readability of the protocol description.
