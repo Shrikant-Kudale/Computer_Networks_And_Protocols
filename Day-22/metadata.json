@@ -1,0 +1,12 @@
+{
+  "day": 22,
+  "date": "2025-02-22",
+  "topic": "HTTP/1.1 vs. HTTP/2 — Request/Response Methods, Headers & Status Codes (`http.server`)",
+  "commit_messages": [
+    "Day 22: add HTTP methods, headers and status codes theory notes to README",
+    "Day 22: document key formulas and worked example for HTTP methods, headers and status codes",
+    "Day 22: implement network_lab.py demo for HTTP methods, headers and status codes",
+    "Day 22: add practice questions and code walkthrough",
+    "Day 22: update metadata.json and finalize HTTP methods, headers and status codes notes"
+  ]
+}
