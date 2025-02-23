@@ -143,3 +143,4 @@ if __name__ == "__main__":
 
 - Revision 1: Improved readability of the protocol description.
 - Revision 2: Fixed minor typos and improved heading consistency.
+- Revision 3: Improved readability of the protocol description.
