@@ -1,0 +1,12 @@
+{
+  "day": 23,
+  "date": "2025-02-23",
+  "topic": "REST API Client Basics & JSON Over HTTP (`urllib.request` & `json`)",
+  "commit_messages": [
+    "Day 23: add REST client and JSON over HTTP theory notes to README",
+    "Day 23: document key formulas and worked example for REST client and JSON over HTTP",
+    "Day 23: implement network_lab.py demo for REST client and JSON over HTTP",
+    "Day 23: add practice questions and code walkthrough",
+    "Day 23: update metadata.json and finalize REST client and JSON over HTTP notes"
+  ]
+}
