@@ -1,0 +1,12 @@
+{
+  "day": 24,
+  "date": "2025-02-24",
+  "topic": "Email Protocols — SMTP, POP3 & IMAP Architecture (`smtplib` & `email`)",
+  "commit_messages": [
+    "Day 24: add SMTP, POP3 and IMAP theory notes to README",
+    "Day 24: document key formulas and worked example for SMTP, POP3 and IMAP",
+    "Day 24: implement network_lab.py demo for SMTP, POP3 and IMAP",
+    "Day 24: add practice questions and code walkthrough",
+    "Day 24: update metadata.json and finalize SMTP, POP3 and IMAP notes"
+  ]
+}
