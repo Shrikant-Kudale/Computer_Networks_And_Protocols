@@ -1,0 +1,12 @@
+{
+  "day": 25,
+  "date": "2025-02-25",
+  "topic": "Network Security Basics — Firewalls, ACLs & Packet Filtering Concepts",
+  "commit_messages": [
+    "Day 25: add firewalls, ACLs and packet filtering theory notes to README",
+    "Day 25: document key formulas and worked example for firewalls, ACLs and packet filtering",
+    "Day 25: implement network_lab.py demo for firewalls, ACLs and packet filtering",
+    "Day 25: add practice questions and code walkthrough",
+    "Day 25: update metadata.json and finalize firewalls, ACLs and packet filtering notes"
+  ]
+}
