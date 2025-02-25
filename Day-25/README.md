@@ -122,3 +122,4 @@ if __name__ == "__main__":
 ## Revision Notes
 
 - Revision 1: Improved readability of the protocol description.
+- Revision 2: Polished the summary and revision checklist.
