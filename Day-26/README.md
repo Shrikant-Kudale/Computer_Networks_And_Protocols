@@ -109,3 +109,4 @@ if __name__ == "__main__":
 
 - Revision 1: Reviewed code comments for clarity.
 - Revision 2: Improved readability of the protocol description.
+- Revision 3: Re-verified the practice questions and their intent.
