@@ -1,0 +1,12 @@
+{
+  "day": 26,
+  "date": "2025-02-26",
+  "topic": "TLS/SSL Handshake, Digital Certificates & HTTPS Inspection (`ssl` module)",
+  "commit_messages": [
+    "Day 26: add TLS handshake and HTTPS inspection theory notes to README",
+    "Day 26: document key formulas and worked example for TLS handshake and HTTPS inspection",
+    "Day 26: implement network_lab.py demo for TLS handshake and HTTPS inspection",
+    "Day 26: add practice questions and code walkthrough",
+    "Day 26: update metadata.json and finalize TLS handshake and HTTPS inspection notes"
+  ]
+}
