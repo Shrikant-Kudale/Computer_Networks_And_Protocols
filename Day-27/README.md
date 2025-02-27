@@ -127,3 +127,4 @@ if __name__ == "__main__":
 - Revision 2: Re-verified the practice questions and their intent.
 - Revision 3: Reviewed code comments for clarity.
 - Revision 4: Polished the summary and revision checklist.
+- Revision 5: Re-read the theory section and tightened the wording.
