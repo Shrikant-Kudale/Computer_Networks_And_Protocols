@@ -130,3 +130,7 @@ if __name__ == "__main__":
 ---
 
 [← Day-27](../Day-27/README.md) | [Repository home](../README.md) | End of the 28-day series
+
+## Revision Notes
+
+- Revision 1: Improved readability of the protocol description.
