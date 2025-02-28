@@ -1,0 +1,12 @@
+{
+  "day": 28,
+  "date": "2025-02-28",
+  "topic": "Capstone — Local Port Scanner, Subnet Calculator & HTTP Health Monitor",
+  "commit_messages": [
+    "Day 28: add capstone scanner, subnet calculator and health monitor theory notes to README",
+    "Day 28: document key formulas and worked example for capstone scanner, subnet calculator and health monitor",
+    "Day 28: implement network_lab.py demo for capstone scanner, subnet calculator and health monitor",
+    "Day 28: add practice questions and code walkthrough",
+    "Day 28: update metadata.json and finalize capstone scanner, subnet calculator and health monitor notes"
+  ]
+}
