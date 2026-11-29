@@ -1,14 +1,13 @@
-<div align="center">
-  <h1>📡 Computer-Networks-Protocols-Lab-Notes</h1>
-  <p><strong>A 28-Day Hands-On Computer Networks & Protocol Engineering Study Notebook</strong></p>
+<h1 align="center">📡 Computer-Networks-Protocols-Lab-Notes</h1>
 
-  <p>
-    <img src="https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-    <img src="https://img.shields.io/badge/TCP%2FIP-Stack-00599C?style=for-the-badge&logo=cisco&logoColor=white" alt="TCP/IP" />
-    <img src="https://img.shields.io/badge/Sockets-Networking-2EA44F?style=for-the-badge&logo=wireshark&logoColor=white" alt="Sockets" />
-    <img src="https://img.shields.io/badge/TLS%2FSSL-Security-D93025?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Security" />
-  </p>
-</div>
+<p align="center"><strong>A 28-Day Hands-On Computer Networks & Protocol Engineering Study Notebook</strong></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TCP%2FIP-Stack-00599C?style=for-the-badge&logo=cisco&logoColor=white" alt="TCP/IP" />
+  <img src="https://img.shields.io/badge/Sockets-Networking-2EA44F?style=for-the-badge&logo=wireshark&logoColor=white" alt="Sockets" />
+  <img src="https://img.shields.io/badge/TLS%2FSSL-Security-D93025?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Security" />
+</p>
 
 ---
 
