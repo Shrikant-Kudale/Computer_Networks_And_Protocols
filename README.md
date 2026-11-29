@@ -9,12 +9,9 @@ Each day pairs protocol theory and formulas with a short, commented Python demo 
 ```
 Computer-Networks-Protocols-Lab-Notes/
 ├── README.md                    <- this file
-├── repo_metadata.json           <- date range and topic list
-├── backdate_commit_pipeline.py  <- interactive backdated git commit pipeline
 ├── Day-01/ ... Day-28/
 │   ├── README.md                <- theory, formulas, worked example, code, practice questions
 │   ├── network_lab.py           <- 35-80 line commented Python demo
-│   └── metadata.json            <- day, date, topic, 5 commit messages
 ```
 
 ## Curriculum
